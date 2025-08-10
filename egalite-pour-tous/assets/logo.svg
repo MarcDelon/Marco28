@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#5ad1b0"/>
+      <stop offset="100%" stop-color="#7aa5ff"/>
+    </linearGradient>
+  </defs>
+  <rect rx="20" ry="20" x="4" y="4" width="112" height="112" fill="url(#g)" />
+  <g fill="#0b1020" font-family="Inter, Arial, sans-serif" font-weight="800" font-size="24" text-anchor="middle">
+    <text x="60" y="68">ÉPT</text>
+  </g>
+</svg>
